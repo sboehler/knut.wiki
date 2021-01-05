@@ -24,7 +24,9 @@ The other motivation is that my use cases seem not to be well supported by other
 
 For one, I started out with tracking everything in Access / Excel many years ago, and I like tabular, columnar reports like the ones you can see in the examples). Aggregation by year, month, quarter or day is a must-have for me, I had difficulties creating those in other tools, but knut can print this report using a few simple flags: 
 
+```shell
 knut balance <journal> --last 6 --months knut balance <journal> --last 6 --days
+```
 
 Day to day, that's usually all I need (although I love to have a web based reporting interface at some point)
 
@@ -36,7 +38,9 @@ Every change in value of a position is being modeled behind the scenes using an 
 
 I never managed to understand the accounting of valuation gains and losses in other tools, but in knut it is as simple as 
 
+```shell
 knut balance <journal> -v CHF
+```
 
 to valuate my entire balance correctly in my native currency (or any other asset, if required).
 
