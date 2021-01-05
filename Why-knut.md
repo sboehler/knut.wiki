@@ -1,6 +1,6 @@
 # Why knut
 
-beans is the original implementation in Haskell, but then it turned out so that Go is paying my bills at the moment. So when I started to learn Go at the beginning of the year, I rewrote beans' parser for fun and exercise. And I liked it and kept going, found a new name, and when I got to the point that knut had more features than beans, I simply put it up on github as knut. 
+beans is the original implementation in Haskell, but then it turned out so that Go is paying my bills at the moment. So when I started to learn Go at the beginning of the year, I rewrote beans' parser for fun and exercise. And I liked it and kept going, found a new name, and when I got to the point that knut had more features than beans, I simply put it up on github as knut. beans is therefore obsolete, as I am not using it anymore, and knut's syntax has moved away significantly in the meantime.
 
 Go is very convenient in that I can easily release binaries for people to try out, it works on all major operating systems, and is far more hackable to the interested public than Haskell (I've read this poor soul's account of nix and stack hell with compassion: https://forum.mustachianpost.com/t/beancount-advancement-thread/2786)
 
