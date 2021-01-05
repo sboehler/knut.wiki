@@ -42,8 +42,8 @@ to valuate my entire balance correctly in my native currency (or any other asset
 
 ## User base
 
-As to the user base, I believe I am the only person using knut seriously at the moment. Rightfully so - it is really unstable and I don't want to limit my creativity right now by committing to stability.
+As to the user base, I believe I am the only person using knut seriously at the moment. Rightfully so - it is really unstable and this is only my side project, not my job.
 
-But I still want to put it out here so people can play around, and take the ideas into other tools if they like. It's open source, so take what you need and do what you want with it.
+But I still want to put it out here so people can play around, see a different take on the plain text accounting theme, and take the ideas into other tools if they like. It's open source, so take what you need and do what you want with it!
 
-Also, the importers can be easily separated and tweaked by other folks, if they have a basic understanding of Go.
+For example, it would be quite easy for anybody who knows some basic Go to refactor them into beancount importers.
